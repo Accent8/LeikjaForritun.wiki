@@ -1,1 +1,0 @@
-[Verkefni 2 - 3d platformer](https://github.com/Accent8/LeikjaForritun/tree/main/Verkefni2)
