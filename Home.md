@@ -2,4 +2,4 @@
 
 [Verkefni 2 - 3D platformer](https://github.com/Accent8/LeikjaForritun/tree/main/Verkefni2)
 
-[Verkefni 3 - Deadzone] (https://github.com/Accent8/LeikjaForritun/tree/main/Verkefni3)
+[Verkefni 3 - Deadzone](https://github.com/Accent8/LeikjaForritun/tree/main/Verkefni3)
